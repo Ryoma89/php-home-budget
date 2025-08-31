@@ -13,6 +13,9 @@ return new class extends Migration
     {
         Schema::create('home_budgets', function (Blueprint $table) {
             $table->id();
+            $table->date('date');
+            $table->integer('category_id');
+            $table->integer('price');
             $table->timestamps();
         });
     }

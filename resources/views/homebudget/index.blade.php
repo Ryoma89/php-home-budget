@@ -31,7 +31,11 @@
                 <label for="date">日付:</label>
                 <input type="date" id="date" name="date">
                 <label for="category">カテゴリ:</label>
-                <select name="category" id="category"></select>
+                <select name="category" id="category">
+                    @foreach($categories as $category)
+                    <option value="{{$category->id}}">{{$category->name}}</option>
+                    @endforeach
+                </select>
                 <label for="price">金額:</label>
                 <input type="text" id="price" name="price">
                 <button type="submit">追加</button>
